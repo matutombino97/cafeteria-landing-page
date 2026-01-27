@@ -234,27 +234,28 @@ footer {
     transform: scale(1.05); /* Efecto de crecimiento sutil */
     box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }
-/* Estilo para el Mapa */
+
 .mapa-contenedor {
     padding: 40px 20px;
     text-align: center;
+    display: flex; /* Usamos flexbox para centrar el contenido */
+    flex-direction: column;
+    align-items: center; 
 }
 
 .mapa-responsive {
-    overflow: hidden;
-    padding-bottom: 56.25%; /* Relación de aspecto */
-    position: relative;
-    height: 0;
+    width: 40%; /* Aquí controlas el ancho del mapa */
+    aspect-ratio: 16 / 9; /* Esto reemplaza el padding-bottom y mantiene la proporción */
     margin-top: 20px;
     border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Un toque de sombra queda genial */
 }
 
 .mapa-responsive iframe {
-    left: 0;
-    top: 0;
+    width: 100%; /* El iframe debe ocupar el 100% de su contenedor padre */
     height: 100%;
-    width: 100%;
-    position: absolute;
+    border: 0;
 }
 .item-menu:hover {
     background-color: #f5ece1;

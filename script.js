@@ -24,23 +24,3 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
-
-document.addEventListener('DOMContentLoaded', () => {
-    const form = document.getElementById('contactForm');
-    const status = document.getElementById('formStatus');
-
-    form.addEventListener('submit', function(event) {
-        event.preventDefault(); // <--- ESTO es lo que evita que la URL cambie
-
-        const nombre = document.getElementById('nombre').value;
-
-        if (nombre.trim() === "") {
-            status.innerHTML = "❌ Por favor escribe tu nombre";
-            status.style.color = "red";
-        } else {
-            status.innerHTML = `✅ ¡Gracias ${nombre}! Tu mensaje ha sido enviado con éxito.`;
-            status.style.color = "green";
-            form.reset(); 
-        }
-    });
-});
